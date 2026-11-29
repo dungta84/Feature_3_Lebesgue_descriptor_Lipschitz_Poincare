@@ -2,13 +2,15 @@
 
 Code and data for Example 5.1 of the manuscript
 
-> Pham Thanh Huu, Phan Thanh An, Tran Anh Dung, Duong Xuan Vinh, Quan Van On,
+> Pham Thanh Huu, Phan Thanh An, Anh-Dũng Tran, Duong Xuan Vinh, Quan Van On,
 > *Lebesgue Integral Shape Descriptors: Lipschitz Stability and Poincaré Inequalities with
-> Applications to UAV Localization*.
+> Applications to UAV Localization*, preprint, 2026.
+> PDF: [`paper/Feature3_Lebesgue_descriptor_Lipschitz_Poincare_preprint.pdf`](paper/Feature3_Lebesgue_descriptor_Lipschitz_Poincare_preprint.pdf)
 
 The code is built on that of Feature 1 (Examples 4.2–4.3 of *Lebesgue Integral-based Shape
-Vector Descriptors with Applications to GPS-Denied UAV Localization*,
-<https://github.com/dungta84/Feature_1_3_UAV_nonGPS_with_nonfly_zone>; see
+Vector Descriptors with Applications to GPS-Denied UAV Localization*, preprint PDF
+<https://github.com/dungta84/Feature_1_3_UAV_nonGPS_with_nonfly_zone/blob/main/paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf>,
+code <https://github.com/dungta84/Feature_1_3_UAV_nonGPS_with_nonfly_zone>; see
 `README_feature1.md`): same reference map, building extraction (HSV threshold, COCH polygons),
 scale (2.445496 px/m) and no-fly zone.
 
@@ -71,6 +73,6 @@ All numbers: `results_example51/example51_numbers.tex`; figures:
 
 ## Contact and license
 
-Prof. Phan Thanh An <thanhan@hcmut.edu.vn>, Tran Anh Dung <tadung.sdh231@hcmut.edu.vn>,
+Prof. Phan Thanh An <thanhan@hcmut.edu.vn>, Anh-Dũng Tran <tadung.sdh231@hcmut.edu.vn>,
 Institute of Mathematical and Computational Sciences (IMACS), Ho Chi Minh City University of
 Technology. MIT License (see `LICENSE`).
