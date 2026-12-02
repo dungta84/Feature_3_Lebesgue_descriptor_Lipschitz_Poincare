@@ -8,8 +8,8 @@ Code and data for Example 5.1 of the manuscript
 > PDF: [`paper/Feature3_Lebesgue_descriptor_Lipschitz_Poincare_preprint.pdf`](paper/Feature3_Lebesgue_descriptor_Lipschitz_Poincare_preprint.pdf)
 
 The code is built on that of Feature 1 (Examples 4.2–4.3 of *Lebesgue Integral-based Shape
-Vector Descriptors with Applications to GPS-Denied UAV Localization*, preprint PDF
-<https://github.com/dungta84/Feature_1_3_UAV_nonGPS_with_nonfly_zone/blob/main/paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf>,
+Vector Descriptors with Applications to GPS-Denied UAV Localization*,
+arXiv:2612.00006, <https://arxiv.org/abs/2612.00006>,
 code <https://github.com/dungta84/Feature_1_3_UAV_nonGPS_with_nonfly_zone>; see
 `README_feature1.md`): same reference map, building extraction (HSV threshold, COCH polygons),
 scale (2.445496 px/m) and no-fly zone.
